@@ -1,6 +1,14 @@
-# VAT Comply API Automation — Pytest + Requests
+# Moved
 
-Task 2 of the 24Slides QA Automation assessment.
+Task 2 was retargeted to **Stripe Test Mode**. Use this repository instead:
+
+**https://github.com/aloc999/stripe-testmode-api-automation**
+
+---
+
+# VAT Comply API Automation — Pytest + Requests (superseded)
+
+Original Task 2 of the 24Slides QA Automation assessment.
 
 Python API test suite for [VAT Comply](https://www.vatcomply.com/documentation): EU VAT number checks, ECB exchange rates, currency metadata, and geolocation. Invalid-credential handling is proven against [Trello](https://developer.atlassian.com/cloud/trello/rest/) (also an allowed Task 2 target) because VAT Comply is a public API and does not issue keys.
 
